@@ -1,0 +1,121 @@
+id_fakta,jenis,kategori,pertanyaan,jawaban,sumber,tanggal,status
+F01,asli,kamar,Berapa jumlah kamar di kos?,Ada 10 kamar.,chat pengelola,2026-11-29,terkonfirmasi
+F01,variasi,kamar,Total kamar di kos ini berapa?,Ada 10 kamar.,chat pengelola,2026-11-29,terkonfirmasi
+F01,variasi,kamar,Kosnya punya berapa kamar?,Ada 10 kamar.,chat pengelola,2026-11-29,terkonfirmasi
+F02,asli,kamar,Apa saja tipe kamar?,Semua kamar bertipe sama (satu tipe).,chat pengelola,2026-11-27,terkonfirmasi
+F02,variasi,kamar,Apakah ada beberapa pilihan tipe kamar?,Semua kamar bertipe sama (satu tipe).,chat pengelola,2026-11-27,terkonfirmasi
+F02,variasi,kamar,Apakah semua kamar sama?,Semua kamar bertipe sama (satu tipe).,chat pengelola,2026-11-27,terkonfirmasi
+F03,asli,tarif,Berapa tarif sewa per bulan?,Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F03,variasi,tarif,Harga kos sebulan berapa?,Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F03,variasi,tarif,"Kalau sewa 1 bulan saja, bayarnya berapa?",Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F03,variasi,tarif,Biaya sewa kamar per bulan berapa ya?,Rp1.500.000 per bulan untuk sewa 1 bulan.,chat pengelola,2026-11-29,terkonfirmasi
+F04,asli,tarif,Apakah ada harga khusus sewa 3 bulan?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F04,variasi,tarif,Kalau sewa 3 bulan jadi lebih murah?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F04,variasi,tarif,Berapa harga per bulan untuk sewa 3 bulan?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F04,variasi,tarif,Ada diskon kalau bayar 3 bulan sekaligus?,"Ya, Rp1.400.000 per bulan jika sewa 3 bulan sekaligus.",chat pengelola,2026-11-29,terkonfirmasi
+F05,asli,fasilitas,Fasilitas apa saja yang tersedia di kamar?,"AC, kasur double bed, TV Android, meja dan kursi, lemari pakaian, kamar mandi dalam.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Isi kamarnya apa saja?,"AC, kasur double bed, TV Android, meja dan kursi, lemari pakaian, kamar mandi dalam.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah kamar ber-AC?,"Ya, kamar dilengkapi AC.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Kasurnya ukuran apa?,Kasur double bed.,chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah ada TV di kamar?,"Ya, ada TV Android.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah disediakan meja dan kursi?,"Ya, tersedia meja dan kursi.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Apakah ada lemari pakaian?,"Ya, tersedia lemari pakaian.",chat pengelola,2026-11-27,terkonfirmasi
+F05,variasi,fasilitas,Kamar mandinya di dalam atau di luar?,Kamar mandi dalam.,chat pengelola,2026-11-27,terkonfirmasi
+F06,asli,fasilitas,Apakah ada WiFi?,"Ya, tersedia WiFi dengan kecepatan 50 Mbps.","chat pengelola, dikonfirmasi ulang",2026-12-05,terkonfirmasi
+F06,variasi,fasilitas,Kosnya ada internet?,"Ya, tersedia WiFi dengan kecepatan 50 Mbps.","chat pengelola, dikonfirmasi ulang",2026-12-05,terkonfirmasi
+F06,variasi,fasilitas,Berapa kecepatan WiFi di kos?,"Ya, tersedia WiFi dengan kecepatan 50 Mbps.","chat pengelola, dikonfirmasi ulang",2026-12-05,terkonfirmasi
+F07,asli,fasilitas,Apakah ada water heater?,Tidak ada water heater.,chat pengelola,2026-11-29,terkonfirmasi
+F07,variasi,fasilitas,Bisa mandi air hangat pakai water heater?,Tidak ada water heater.,chat pengelola,2026-11-29,terkonfirmasi
+F07,variasi,fasilitas,Kamar mandinya dilengkapi pemanas air?,Tidak ada water heater.,chat pengelola,2026-11-29,terkonfirmasi
+F08,asli,fasilitas,Apakah ada CCTV?,"Ya, CCTV 24 jam.",chat pengelola,2026-11-27,terkonfirmasi
+F08,variasi,fasilitas,Apakah kos diawasi kamera?,"Ya, CCTV 24 jam.",chat pengelola,2026-11-27,terkonfirmasi
+F08,variasi,fasilitas,CCTV-nya aktif sepanjang hari?,"Ya, CCTV 24 jam.",chat pengelola,2026-11-27,terkonfirmasi
+F09,asli,fasilitas,Apakah ada parkir?,"Ya, parkiran luas untuk motor dan mobil.",chat pengelola,2026-11-27,terkonfirmasi
+F09,variasi,fasilitas,Bisa parkir motor di kos?,"Bisa, tersedia parkiran luas untuk motor dan mobil.",chat pengelola,2026-11-27,terkonfirmasi
+F09,variasi,fasilitas,"Kalau bawa mobil, ada tempat parkirnya?","Ada, tersedia parkiran luas untuk motor dan mobil.",chat pengelola,2026-11-27,terkonfirmasi
+F11,asli,aturan,Apakah akses ke kos 24 jam?,"Ya, penghuni memiliki akses 24 jam. Jam malam pukul 22.00 hanya berlaku untuk tamu.",chat pengelola,2026-12-08,terkonfirmasi
+F11,variasi,aturan,Apakah penghuni bisa keluar masuk 24 jam?,"Ya, penghuni memiliki akses 24 jam. Jam malam pukul 22.00 hanya berlaku untuk tamu.",chat pengelola,2026-12-08,terkonfirmasi
+F12,asli,aturan,Apakah ada jam malam?,"Ada, tamu yang hanya berkunjung dibatasi sampai pukul 22.00. Tamu boleh menginap jika sudah melapor kepada pengelola. Penghuni tetap memiliki akses 24 jam.",chat pengelola,2026-12-08,terkonfirmasi
+F12,variasi,aturan,Jam malamnya pukul berapa?,"Ada, tamu yang hanya berkunjung dibatasi sampai pukul 22.00. Tamu boleh menginap jika sudah melapor kepada pengelola. Penghuni tetap memiliki akses 24 jam.",chat pengelola,2026-12-08,terkonfirmasi
+F12,variasi,aturan,Apakah ada batas waktu malam di kos?,"Ada, tamu yang hanya berkunjung dibatasi sampai pukul 22.00. Tamu boleh menginap jika sudah melapor kepada pengelola. Penghuni tetap memiliki akses 24 jam.",chat pengelola,2026-12-08,terkonfirmasi
+F13,asli,aturan,Apakah tamu boleh menginap?,"Boleh, asal melapor kepada pengelola. Jika tidak melapor untuk menginap, tamu hanya boleh berkunjung sampai pukul 22.00.",chat pengelola,2026-12-08,terkonfirmasi
+F13,variasi,aturan,Bolehkah teman menginap?,"Boleh, asal melapor kepada pengelola. Jika tidak melapor untuk menginap, tamu hanya boleh berkunjung sampai pukul 22.00.",chat pengelola,2026-12-08,terkonfirmasi
+F13,variasi,aturan,Apa syaratnya kalau ada tamu menginap?,"Boleh, asal melapor kepada pengelola. Jika tidak melapor untuk menginap, tamu hanya boleh berkunjung sampai pukul 22.00.",chat pengelola,2026-12-08,terkonfirmasi
+F14,asli,biaya,Bagaimana dengan listrik?,"Listrik memakai token terpisah, dibayar sesuai pemakaian masing-masing penghuni.",chat pengelola,2026-11-29,terkonfirmasi
+F14,variasi,biaya,Apakah listrik memakai token?,"Listrik memakai token terpisah, dibayar sesuai pemakaian masing-masing penghuni.",chat pengelola,2026-11-29,terkonfirmasi
+F14,variasi,biaya,Apakah biaya listrik sudah termasuk sewa?,"Tidak, listrik memakai token terpisah sesuai pemakaian masing-masing penghuni.",chat pengelola,2026-11-29,terkonfirmasi
+F14,variasi,biaya,Siapa yang membayar listrik kamar?,"Masing-masing penghuni, memakai token sesuai pemakaian.",chat pengelola,2026-11-29,terkonfirmasi
+F15,asli,lokasi,Di mana lokasi kos?,"Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Alamat kosnya di mana?,"Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Kos ini ada di daerah mana?,"Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Kabupaten Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Apakah kos berada di Jalan Kaliurang?,"Ya, di Jl. Kaliurang, Dayu, Sinduharjo, Kec. Ngaglik, Sleman, DI Yogyakarta 56483.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Kosnya masuk kecamatan apa?,"Kecamatan Ngaglik, Kabupaten Sleman.",wawancara,2026-10-26,terkonfirmasi
+F15,variasi,lokasi,Berapa kode pos alamat kos?,56483.,wawancara,2026-10-26,terkonfirmasi
+F16,asli,booking,Bagaimana cara booking kamar?,"Booking dilakukan lewat WhatsApp terlebih dahulu, kemudian calon penyewa survei ke kos.",chat pengelola,2026-12-07,terkonfirmasi
+F16,variasi,booking,"Booking lewat apa, WhatsApp atau survei dulu?","Hubungi lewat WhatsApp dulu, setelah itu survei ke kos.",chat pengelola,2026-12-07,terkonfirmasi
+F16,variasi,booking,Apa langkah-langkah untuk memesan kamar?,"Hubungi pengelola lewat WhatsApp terlebih dahulu, kemudian survei ke kos.",chat pengelola,2026-12-07,terkonfirmasi
+F16,variasi,booking,Apakah harus survei dulu sebelum booking?,"Mulai dari WhatsApp dulu, kemudian survei ke kos.",chat pengelola,2026-12-07,terkonfirmasi
+F17,asli,booking,Pembayaran bisa lewat apa?,Pembayaran dilakukan lewat transfer.,chat pengelola,2026-12-07,terkonfirmasi
+F17,variasi,booking,Apakah pembayaran bisa tunai?,Pembayaran dilakukan lewat transfer.,chat pengelola,2026-12-07,terkonfirmasi
+F17,variasi,booking,Bayar sewa kos lewat transfer atau tunai?,Pembayaran lewat transfer.,chat pengelola,2026-12-07,terkonfirmasi
+F17,variasi,booking,Metode pembayaran sewa apa saja?,Pembayaran dilakukan lewat transfer.,chat pengelola,2026-12-07,terkonfirmasi
+F18,asli,biaya,Apakah ada DP untuk booking kamar?,"Ya, ada DP untuk booking kamar.",chat pengelola,2026-12-07,terkonfirmasi
+F18,variasi,biaya,Booking kamar harus bayar DP dulu?,"Ya, booking kamar menggunakan DP.",chat pengelola,2026-12-07,terkonfirmasi
+F18,variasi,biaya,Apakah booking butuh uang muka?,"Ya, ada DP untuk booking kamar.",chat pengelola,2026-12-07,terkonfirmasi
+F18,variasi,biaya,Apakah ada DP kalau mau pesan kamar?,"Ya, ada DP untuk booking kamar.",chat pengelola,2026-12-07,terkonfirmasi
+F19,asli,biaya,Apakah DP bisa dikembalikan jika booking dibatalkan?,"Tergantung siapa yang membatalkan. Jika dibatalkan oleh pihak kos karena kamar penuh, DP dikembalikan. Jika dibatalkan oleh penyewa, DP hangus.",chat pengelola,2026-12-07,terkonfirmasi
+F19,variasi,biaya,"Kalau saya batal booking, DP-nya kembali?","Jika pembatalan dari penyewa, DP hangus.",chat pengelola,2026-12-07,terkonfirmasi
+F19,variasi,biaya,Apakah DP hangus kalau batal?,"DP hangus jika penyewa yang membatalkan. Jika pembatalan dari pihak kos karena kamar penuh, DP dikembalikan.",chat pengelola,2026-12-07,terkonfirmasi
+F19,variasi,biaya,"Kalau kamar ternyata penuh, DP dikembalikan?","Ya, jika pembatalan dari pihak kos karena kamar penuh, DP dikembalikan.",chat pengelola,2026-12-07,terkonfirmasi
+F20,asli,biaya,Apakah ada denda telat bayar?,Ketentuan denda telat bayar tergantung kondisi dan tidak bisa dipastikan. Silakan tanyakan langsung ke pengelola.,chat pengelola,2026-12-07,terkonfirmasi
+F20,variasi,biaya,Berapa denda kalau telat bayar sewa?,Besaran denda tidak bisa dipastikan karena tergantung kondisi. Silakan tanyakan langsung ke pengelola.,chat pengelola,2026-12-07,terkonfirmasi
+F20,variasi,biaya,Telat bayar kena denda mulai hari keberapa?,Ketentuannya tergantung kondisi dan tidak bisa dipastikan. Silakan tanyakan langsung ke pengelola.,chat pengelola,2026-12-07,terkonfirmasi
+F20,variasi,biaya,Bagaimana kalau telat membayar setelah jatuh tempo?,Tergantung kondisi dan tidak bisa dipastikan. Silakan tanyakan langsung ke pengelola.,chat pengelola,2026-12-07,terkonfirmasi
+F21,asli,kamar,Satu kamar maksimal berapa orang?,Maksimal 2 orang per kamar.,chat pengelola,2026-12-07,terkonfirmasi
+F21,variasi,kamar,Boleh satu kamar dihuni berdua?,"Boleh, maksimal 2 orang per kamar.",chat pengelola,2026-12-07,terkonfirmasi
+F21,variasi,kamar,Kapasitas kamar berapa orang?,Maksimal 2 orang per kamar.,chat pengelola,2026-12-07,terkonfirmasi
+F21,variasi,kamar,Apakah kamar bisa ditempati lebih dari 2 orang?,"Tidak, maksimal 2 orang per kamar.",chat pengelola,2026-12-07,terkonfirmasi
+F22,asli,biaya,Apakah ada biaya tambahan jika kamar dihuni berdua?,"Ya, ada biaya tambahan Rp200.000 jika kamar dihuni berdua. Biaya ini dihitung per bulan.",chat pengelola; periode per bulan: asumsi tim,2026-12-08,perlu konfirmasi
+F22,variasi,biaya,Berapa biaya tambahan kalau tinggal berdua?,Biaya tambahan Rp200.000 jika kamar dihuni berdua. Biaya ini dihitung per bulan.,chat pengelola; periode per bulan: asumsi tim,2026-12-08,perlu konfirmasi
+F22,variasi,biaya,"Kalau sekamar berdua, bayarnya lebih mahal?","Ya, ada biaya tambahan Rp200.000 jika kamar dihuni berdua. Biaya ini dihitung per bulan.",chat pengelola; periode per bulan: asumsi tim,2026-12-08,perlu konfirmasi
+F22,variasi,biaya,Apakah tinggal berdua kena biaya tambahan?,"Ya, biaya tambahan Rp200.000 jika kamar dihuni berdua. Biaya ini dihitung per bulan.",chat pengelola; periode per bulan: asumsi tim,2026-12-08,perlu konfirmasi
+F23,asli,biaya,"Apakah air, WiFi, dan sampah sudah termasuk di harga sewa?","Ya, WiFi, air, dan sampah sudah termasuk fasilitas di harga sewa. Listrik tidak termasuk karena memakai token terpisah.",chat pengelola,2026-12-07,terkonfirmasi
+F23,variasi,biaya,Apakah biaya air sudah termasuk sewa?,"Ya, air sudah termasuk fasilitas di harga sewa.",chat pengelola,2026-12-07,terkonfirmasi
+F23,variasi,biaya,Apakah WiFi gratis atau bayar sendiri?,WiFi sudah termasuk fasilitas di harga sewa.,chat pengelola,2026-12-07,terkonfirmasi
+F23,variasi,biaya,Apakah biaya sampah sudah termasuk?,"Ya, biaya sampah sudah termasuk fasilitas di harga sewa.",chat pengelola,2026-12-07,terkonfirmasi
+F23,variasi,biaya,Biaya apa saja yang belum termasuk di harga sewa?,"Listrik belum termasuk karena memakai token terpisah. WiFi, air, dan sampah sudah termasuk.",chat pengelola,2026-12-07,terkonfirmasi
+F24,asli,aturan,Bagaimana cara memperpanjang sewa?,Cukup mengabari pengelola jauh-jauh hari sebelum masa sewa berakhir.,chat pengelola,2026-12-07,terkonfirmasi
+F24,variasi,aturan,"Kalau mau perpanjang sewa, harus ngapain?",Cukup mengabari pengelola jauh-jauh hari.,chat pengelola,2026-12-07,terkonfirmasi
+F24,variasi,aturan,Kapan sebaiknya memberi tahu untuk perpanjang sewa?,Sebaiknya mengabari pengelola jauh-jauh hari.,chat pengelola,2026-12-07,terkonfirmasi
+F24,variasi,aturan,Apakah perpanjangan sewa ada prosedur khusus?,Cukup mengabari pengelola jauh-jauh hari sebelum masa sewa berakhir.,chat pengelola,2026-12-07,terkonfirmasi
+F25,asli,aturan,"Kalau mau berhenti sewa, harus memberi tahu berapa hari sebelumnya?",Penyewa cukup mengabari pengelola jauh-jauh hari sebelum berhenti sewa.,chat pengelola,2026-12-07,terkonfirmasi
+F25,variasi,aturan,Bagaimana cara berhenti sewa?,Cukup mengabari pengelola jauh-jauh hari sebelum berhenti.,chat pengelola,2026-12-07,terkonfirmasi
+F25,variasi,aturan,Berapa lama sebelumnya harus kasih tahu kalau mau keluar kos?,Mengabari pengelola jauh-jauh hari sebelumnya.,chat pengelola,2026-12-07,terkonfirmasi
+F25,variasi,aturan,Apakah ada pemberitahuan sebelum berhenti sewa?,"Ya, penyewa mengabari pengelola jauh-jauh hari sebelum berhenti sewa.",chat pengelola,2026-12-07,terkonfirmasi
+F26,asli,biaya,Apakah ada uang jaminan?,Tidak ada uang jaminan.,chat pengelola,2026-12-07,terkonfirmasi
+F26,variasi,biaya,Apakah ada deposit yang dikembalikan saat berhenti sewa?,"Tidak ada uang jaminan, jadi tidak ada deposit yang dikembalikan.",chat pengelola,2026-12-07,terkonfirmasi
+F26,variasi,biaya,Perlu bayar uang jaminan di awal?,"Tidak, tidak ada uang jaminan.",chat pengelola,2026-12-07,terkonfirmasi
+F26,variasi,biaya,Uang jaminan dikembalikan atau tidak?,Tidak ada uang jaminan.,chat pengelola,2026-12-07,terkonfirmasi
+F27,asli,kontak,Berapa nomor kontak pengelola kos?,Pengelola dapat dihubungi lewat WhatsApp di +62 821-9926-9238.,pengelola,2026-12-08,terkonfirmasi
+F27,variasi,kontak,Nomor WhatsApp pengelola berapa?,Pengelola dapat dihubungi lewat WhatsApp di +62 821-9926-9238.,pengelola,2026-12-08,terkonfirmasi
+F27,variasi,kontak,Bagaimana cara menghubungi pengelola kos?,Hubungi pengelola lewat WhatsApp di +62 821-9926-9238.,pengelola,2026-12-08,terkonfirmasi
+F27,variasi,kontak,Ada nomor yang bisa dihubungi untuk tanya-tanya?,"Ada, hubungi pengelola lewat WhatsApp di +62 821-9926-9238.",pengelola,2026-12-08,terkonfirmasi
+F27,variasi,kontak,Kontak untuk booking atau survei kamar?,Hubungi pengelola lewat WhatsApp di +62 821-9926-9238.,pengelola,2026-12-08,terkonfirmasi
+F28,asli,tarif,"Kalau sewa 3 bulan, apakah dibayar sekaligus?","Ya, sewa 3 bulan dibayar sekaligus dengan total Rp4.200.000 (3 x Rp1.400.000), sehingga biaya per bulan lebih murah dibanding sewa 1 bulan.",tim proyek,2026-12-08,terkonfirmasi
+F28,variasi,tarif,Berapa total yang dibayar untuk sewa 3 bulan?,"Total Rp4.200.000, dibayar sekaligus untuk 3 bulan (Rp1.400.000 per bulan).",tim proyek,2026-12-08,terkonfirmasi
+F28,variasi,tarif,Bayar 3 bulan langsung berapa?,"Rp4.200.000 untuk 3 bulan, dibayar sekaligus.",tim proyek,2026-12-08,terkonfirmasi
+F28,variasi,tarif,Apakah sewa 3 bulan dibayar di awal?,"Ya, sewa 3 bulan dibayar sekaligus dengan total Rp4.200.000.",tim proyek,2026-12-08,terkonfirmasi
+F29,asli,biaya,Berapa nominal DP untuk booking kamar?,Nominal DP belum bisa dipastikan di sini. Silakan tanyakan langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F29,variasi,biaya,DP-nya berapa?,Nominal DP perlu dikonfirmasi ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F29,variasi,biaya,Berapa uang muka untuk pesan kamar?,Besaran DP silakan ditanyakan ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F29,variasi,biaya,Minimal DP berapa kalau mau booking?,Nominal DP perlu dikonfirmasi langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F30,asli,booking,DP dibayar sebelum atau sesudah survei?,Urutan survei dan pembayaran DP sebaiknya dikonfirmasi langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F30,variasi,booking,Bayar DP dulu atau survei dulu?,Silakan tanyakan urutannya ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F30,variasi,booking,Apakah harus survei dulu sebelum bayar DP?,Detail urutannya perlu dikonfirmasi ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F31,asli,kamar,"Kos ini untuk putra, putri, atau campur?",Kos ini khusus putra.,tim proyek,2026-12-08,terkonfirmasi
+F31,variasi,kamar,Apakah ini kos putra?,"Ya, ini kos khusus putra.",tim proyek,2026-12-08,terkonfirmasi
+F31,variasi,kamar,Apakah kos ini menerima penghuni perempuan?,"Tidak, kos ini khusus putra.",tim proyek,2026-12-08,terkonfirmasi
+F31,variasi,kamar,Kosnya khusus cowok atau campur?,Kos ini khusus putra.,tim proyek,2026-12-08,terkonfirmasi
+F32,asli,booking,Kapan jam survei kamar dan perlu janji dulu?,Jadwal dan detail survei silakan ditanyakan langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek,2026-12-08,terkonfirmasi
+F32,variasi,booking,Survei kamar bisa jam berapa saja?,Jadwal survei dapat ditanyakan ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek,2026-12-08,terkonfirmasi
+F32,variasi,booking,"Mau lihat kamar dulu, harus bikin janji?",Silakan hubungi pengelola lewat WhatsApp di +62 821-9926-9238 untuk detail dan jadwal survei.,tim proyek,2026-12-08,terkonfirmasi
