@@ -1,0 +1,249 @@
+intent,pertanyaan
+F01,jumlah kamarnya ada berapa
+F01,kos ini kapasitasnya berapa kamar
+F01,brp kamar yang disewakan
+F01,total unit kamar di kost krisna aji
+F01,kamar di sini banyak gak
+F01,ada berapa unit kamar kak
+F01,kos ini isinya berapa kamar sih
+F01,mau tau jumlah kamar yang ada
+F02,tipe kamarnya apa aja
+F02,ada kamar yang lebih besar gak
+F02,kamarnya beda beda atau sama semua
+F02,ada pilihan kamar standar dan premium?
+F02,ukuran kamar semuanya sama?
+F02,ada kamar tipe lain?
+F02,jenis kamar yang tersedia apa
+F02,kamar ada kelasnya gak
+F03,berapa sewa bulanan
+F03,tarif kamar per bulannya berapa
+F03,harga sewa satu bulan
+F03,biaya kos bulanan berapa kak
+F03,bulanan bayar brp
+F03,kalo ngekos sebulan harganya
+F03,sewa per bulan berapa rupiah
+F03,berapa harga kamarnya
+F03,harga kos disini berapa
+F04,sewa 3 bulan lebih murah gak
+F04,ada potongan harga kalau sewa tiga bulan
+F04,harga paket 3 bulan per bulannya berapa
+F04,kalau ambil tiga bulan dapat diskon?
+F04,ada harga khusus untuk sewa lebih lama?
+F04,sewa per 3 bulan harganya beda?
+F04,diskon sewa jangka panjang ada?
+F04,tiga bulan sekaligus per bulannya jadi berapa
+F05,fasilitas kamarnya apa saja
+F05,dalam kamar ada apa aja
+F05,kamarnya full furnished?
+F05,dapat kasur dan lemari gak
+F05,ada ac di kamar?
+F05,kamarnya pakai kipas atau ac
+F05,tv nya smart tv?
+F05,ada meja belajar?
+F05,kamar mandinya di dalam kamar?
+F05,kasurnya single atau double
+F05,perabot kamar apa saja
+F06,tersedia jaringan wifi di kos?
+F06,wifi nya berapa mbps
+F06,internetnya cepat gak
+F06,ada koneksi internet di kamar?
+F06,kecepatan internet kos berapa
+F06,wifi nya lancar buat kerja online?
+F06,disediakan wifi tidak
+F07,ada pemanas air?
+F07,mandinya bisa air hangat?
+F07,kamar mandi ada water heater nya
+F07,air panas tersedia gak
+F07,ada heater di kamar mandi?
+F07,airnya dingin semua ya
+F08,keamanannya gimana ada cctv
+F08,ada kamera pengawas?
+F08,area kos terpantau kamera gak
+F08,cctv nyala 24 jam?
+F08,apakah ada cctv di area kos
+F08,keamanan kos dijaga cctv?
+F09,ada tempat parkir motor?
+F09,parkirannya luas gak
+F09,bisa bawa mobil ke kos?
+F09,parkir mobil tersedia?
+F09,motor parkir dimana
+F09,ada lahan parkir kendaraan
+F09,parkir motor aman gak
+F11,boleh pulang malam?
+F11,penghuni bisa masuk jam berapa saja?
+F11,kos nya 24 jam?
+F11,kalau pulang jam 2 pagi bisa masuk?
+F11,ada batas jam pulang buat penghuni?
+F11,akses keluar masuk bebas?
+F11,pintu kos dikunci jam berapa untuk penghuni
+F11,bisa keluar malam malam?
+F12,jam malam kos jam berapa
+F12,tamu dibatasi sampai jam berapa
+F12,ada batas jam berkunjung?
+F12,jam berkunjung tamu sampai kapan
+F12,teman boleh main sampai malam?
+F12,aturan jam malam di kos gimana
+F12,jam kunjungan tamu dibatasi?
+F13,teman boleh nginap?
+F13,tamu boleh tidur di kamar?
+F13,keluarga boleh menginap?
+F13,bisa ajak teman nginep?
+F13,aturan tamu menginap apa
+F13,boleh bawa teman bermalam?
+F13,tamu nginap harus izin?
+F13,saudara datang boleh menginap di kamar?
+F14,listriknya gimana
+F14,bayar listrik sendiri atau termasuk
+F14,listrik pakai token?
+F14,listrik ditanggung pemilik?
+F14,sistem listriknya token atau pascabayar
+F14,isi token listrik sendiri?
+F14,biaya listrik dihitung gimana
+F14,listrik include sewa gak
+F15,kos nya di jalan apa
+F15,alamatnya dimana
+F15,lokasi kos krisna aji
+F15,kos ada di daerah kaliurang?
+F15,share lokasi kos dong
+F15,kos di sleman bagian mana
+F15,letak kos dimana
+F15,minta alamat kos
+F16,cara pesan kamar gimana
+F16,mau booking kamar caranya
+F16,prosedur sewa kamar gimana
+F16,mau ngekos harus ngapain dulu
+F16,gimana cara daftar jadi penghuni
+F16,langkah booking kos
+F16,pesan kamar lewat mana
+F16,booking bisa lewat whatsapp?
+F17,bayar sewa pakai apa
+F17,boleh bayar pakai uang tunai langsung ke pengelola?
+F17,pembayaran via transfer bank?
+F17,metode bayarnya apa
+F17,pembayaran harus non tunai?
+F17,bayarnya transfer ya?
+F17,cara bayar sewa kos gimana
+F18,booking pakai dp?
+F18,ada uang muka buat pesan kamar
+F18,harus dp dulu?
+F18,booking kamar perlu bayar di awal?
+F18,perlu tanda jadi untuk booking?
+F18,pesan kamar wajib dp?
+F18,ada sistem dp?
+F19,dp bisa balik kalau batal
+F19,dp hangus kalau saya cancel?
+F19,kalau gak jadi sewa dp nya gimana
+F19,dp dikembalikan gak kalau kamar penuh
+F19,batal booking uang dp kembali?
+F19,uang dp bisa diminta lagi kalau tidak jadi?
+F19,cancel booking dp nya hilang?
+F19,kalau pihak kos yang batalin dp balik?
+F20,kalau telat bayar gimana
+F20,ada denda keterlambatan?
+F20,telat bayar sewa kena sanksi?
+F20,dendanya berapa kalau terlambat
+F20,bayar lewat jatuh tempo ada denda?
+F20,keterlambatan pembayaran ada biaya tambahan?
+F20,kalau bayar mundur beberapa hari gimana
+F21,satu kamar boleh berapa orang
+F21,boleh sekamar berdua?
+F21,kamar bisa diisi 3 orang?
+F21,maksimal penghuni per kamar
+F21,boleh tinggal bareng teman sekamar?
+F21,satu kamar untuk berapa orang
+F21,bisa sharing kamar?
+F21,kapasitas penghuni per kamar berapa
+F22,kalau berdua bayar lebih?
+F22,biaya tambahan untuk penghuni kedua berapa
+F22,sekamar berdua ada charge tambahan?
+F22,tinggal berdua harganya jadi berapa
+F22,tambah orang di kamar kena biaya?
+F22,biaya kalau sharing kamar berdua
+F22,penghuni kedua bayar berapa
+F22,berdua dalam satu kamar nambah berapa
+F23,air sudah termasuk sewa?
+F23,wifi termasuk harga sewa?
+F23,biaya sampah bayar sendiri?
+F23,harga sewa sudah termasuk apa saja
+F23,ada biaya bulanan lain selain sewa?
+F23,air bayar terpisah gak
+F23,iuran sampah ada?
+F23,selain sewa bayar apa lagi
+F24,mau perpanjang sewa
+F24,cara extend sewa kos
+F24,kalau mau lanjut ngekos gimana
+F24,perpanjangan kontrak gimana caranya
+F24,mau nambah masa sewa harus ngapain
+F24,lanjut sewa harus lapor kapan
+F24,prosedur perpanjang kos
+F25,mau keluar dari kos gimana
+F25,rencana keluar kos perlu info ke pengelola kapan
+F25,berhenti ngekos prosedurnya
+F25,mau stop sewa harus bilang dulu?
+F25,pemberitahuan keluar kos berapa hari sebelumnya
+F25,kalau gak lanjut sewa harus lapor?
+F25,cara mengakhiri sewa
+F26,apakah diminta deposit saat masuk
+F26,perlu uang jaminan gak
+F26,bayar deposit di awal?
+F26,ada jaminan yang harus dibayar
+F26,deposit kamar berapa
+F26,uang jaminan dikembalikan?
+F26,kos ini minta dana jaminan?
+F27,nomor pengelola berapa
+F27,kontak pemilik kos
+F27,boleh minta kontak whatsapp nya
+F27,hubungi siapa untuk tanya kos
+F27,nomor hp pengelola kos
+F27,bisa minta kontak admin kos
+F27,wa pengelola berapa
+F27,cara kontak pengelola
+F28,sewa 3 bulan bayar total berapa
+F28,3 bulan harus dibayar langsung?
+F28,total biaya sewa tiga bulan
+F28,bayar tiga bulan sekaligus jadi berapa
+F28,sewa 3 bulan boleh dicicil?
+F28,paket 3 bulan dibayar di depan?
+F28,jumlah yang dibayar untuk 3 bulan
+F28,tiga bulan totalnya berapa rupiah
+F29,berapa dp nya
+F29,nominal uang muka berapa
+F29,dp minimal berapa rupiah
+F29,besaran dp untuk booking
+F29,dp kamar berapa kak
+F29,uang tanda jadi berapa
+F29,berapa yang harus dibayar untuk dp
+F30,dp sebelum survei?
+F30,bayar dp nya setelah lihat kamar?
+F30,sebelum transfer uang muka perlu lihat kamar dulu?
+F30,urutan dp dan survei gimana
+F30,dp harus dibayar sebelum lihat kos?
+F30,lihat kamar dulu atau bayar dp dulu
+F30,boleh survei sebelum transfer dp?
+F31,kos ini untuk gender apa
+F31,kos ini buat laki laki?
+F31,perempuan boleh ngekos disini?
+F31,kos campur?
+F31,khusus cowok ya?
+F31,kos nya untuk mahasiswa putra?
+F31,cewek bisa sewa kamar?
+F31,penghuni kos laki laki semua?
+F32,jam survei kapan
+F32,bisa lihat kamar kapan saja?
+F32,survei harus janjian dulu?
+F32,mau lihat kos hari ini bisa?
+F32,jadwal lihat kamar
+F32,survei kos jam berapa
+F32,kapan bisa datang lihat kamar
+F32,survei perlu konfirmasi dulu?
+sapaan,hallo
+sapaan,hai
+sapaan,pagi kak
+sapaan,selamat sore
+sapaan,halo admin
+sapaan,permisi kak
+terima_kasih,oke terima kasih
+terima_kasih,makasih banyak
+terima_kasih,thank you
+terima_kasih,siap makasih
+terima_kasih,terimakasih infonya kak

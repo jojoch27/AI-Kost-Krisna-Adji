@@ -25,7 +25,7 @@ SLANG_MAP = {
 
 FALLBACK_ANSWER = (
     "Maaf, informasi tersebut belum tersedia di data Kost Krisna Aji. "
-    "Silakan hubungi pengelola kos atau ajukan jadwal survei melalui formulir di website."
+    "Untuk informasi lebih lanjut:"
 )
 
 SYSTEM_INSTRUCTION = (
@@ -73,7 +73,7 @@ def _is_confirmed(status: str) -> bool:
 class KosRAGEngine:
     def __init__(
         self,
-        csv_path: str = "kos_faq_dataset.csv",
+        csv_path: str = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "kos_faq_dataset.csv"),
         embed_model: str = "gemini-embedding-001",
         gen_model: str = "gemini-3.5-flash-lite",
         top_k: int = 3,
@@ -100,8 +100,15 @@ class KosRAGEngine:
 
         self.df = pd.read_csv(csv_path, encoding="utf-8-sig")
         self.facts = self._build_facts()
+        self.fallback_answer = self._build_fallback_answer()
         self.entries = self._build_entries()
         self.index = self._build_faiss_index(csv_path)
+
+    def _build_fallback_answer(self) -> str:
+        # Kontak diambil dari dataset agar nomor pengelola cukup diperbarui di CSV saja.
+        contacts = [f["jawaban"] for f in self.facts.values() if str(f["kategori"]).lower() == "kontak"]
+        base = FALLBACK_ANSWER.strip()
+        return f"{base} {contacts[0]}" if contacts else base
 
     def _build_facts(self) -> dict[str, dict]:
         """Satu fakta per id_fakta, memakai baris 'asli' yang jawabannya paling lengkap."""
@@ -224,7 +231,7 @@ class KosRAGEngine:
         if available_rooms is not None:
             context_lines.append(f"- [ketersediaan] Jumlah kamar kosong saat ini: {available_rooms} kamar.")
         if not context_lines:
-            return FALLBACK_ANSWER, True
+            return self.fallback_answer, True
 
         needs_confirm = any(not _is_confirmed(d["status"]) for d in retrieved_docs)
         prompt = "KONTEKS KOS:\n" + "\n".join(context_lines) + f"\n\nPERTANYAAN PENGGUNA:\n{query}"
@@ -247,7 +254,7 @@ class KosRAGEngine:
             logger.exception("Gagal memanggil model generatif %s", self.gen_model)
             return "Maaf, terjadi gangguan saat memproses pertanyaan. Silakan coba lagi sebentar lagi.", True
 
-        return (text or FALLBACK_ANSWER), needs_confirm
+        return (text or self.fallback_answer), needs_confirm
 
     def answer(self, query: str, available_rooms: int | None = None) -> dict:
         docs = self.retrieve(query)

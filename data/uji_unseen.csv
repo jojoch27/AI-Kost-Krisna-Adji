@@ -1,0 +1,49 @@
+pertanyaan,intent
+ada berapa kamar total kak,F01
+kamarnya ada yang tipe vip gak,F02
+harga kost per bulan brp,F03
+sebulan bayar berapa min,F03
+kalau ambil 3 bulan dapet harga berapa,F04
+ada promo sewa 3 bulanan?,F04
+di kamar dapet apa aja,F05
+kamar udah ada ac nya?,F05
+km dalam atau luar,F05
+wifi nya kenceng gak,F06
+air panas ada?,F07
+ada cctv nya ga,F08
+motor bisa parkir di dalam?,F09
+penghuni bisa pulang tengah malam?,F11
+tamu boleh main sampai jam berapa,F12
+pacar boleh nginep?,F13
+listriknya bayar sendiri?,F14
+lokasinya dimana ya kak,F15
+alamat lengkap kos,F15
+gimana caranya mau ngekos disini,F16
+bayarnya bisa cash?,F17
+perlu bayar dp gak buat booking,F18
+dp bisa refund kalau gajadi?,F19
+telat bayar didenda?,F20
+sekamar boleh bertiga?,F21
+kalau berdua nambah biaya?,F22
+air sama sampah udah include?,F23
+mau lanjut sewa bulan depan gimana,F24
+kalau mau pindah dari kos harus bilang kapan,F25
+ada deposit gak,F26
+minta nomor wa pemilik,F27
+3 bulan totalnya berapa,F28
+dp nya berapa rupiah,F29
+dp dulu baru survei atau gimana,F30
+kos cowok atau cewek,F31
+bisa survei hari minggu?,F32
+halo kak,sapaan
+makasih ya,terima_kasih
+dekat kampus ugm gak,fallback
+ada laundry di dekat kos?,fallback
+boleh bawa kucing?,fallback
+ada dapur bersama?,fallback
+jualan makanan di sekitar kos apa aja,fallback
+cuaca jogja hari ini gimana,fallback
+boleh pelihara kelinci gak kak,fallback
+toko buku terdekat di mana,fallback
+ada gym di kos?,fallback
+tolong buatin surat lamaran kerja,fallback

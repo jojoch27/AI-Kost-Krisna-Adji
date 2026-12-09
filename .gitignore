@@ -1,4 +1,12 @@
+# Rahasia dan cache
 .env
-*.env
-__pycache__/
 .rag_cache/
+__pycache__/
+.ipynb_checkpoints/
+
+# Dihasilkan oleh pipeline_intent.ipynb (bisa dibuat ulang dengan Run All).
+# Hapus baris di bawah jika tim Full-stack perlu menjalankan API tanpa membuka notebook.
+model/
+preprocessing.py
+chatbot.py
+app.py
