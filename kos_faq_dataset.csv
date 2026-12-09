@@ -105,10 +105,10 @@ F28,asli,tarif,"Kalau sewa 3 bulan, apakah dibayar sekaligus?","Ya, sewa 3 bulan
 F28,variasi,tarif,Berapa total yang dibayar untuk sewa 3 bulan?,"Total Rp4.200.000, dibayar sekaligus untuk 3 bulan (Rp1.400.000 per bulan).",tim proyek,2026-12-08,terkonfirmasi
 F28,variasi,tarif,Bayar 3 bulan langsung berapa?,"Rp4.200.000 untuk 3 bulan, dibayar sekaligus.",tim proyek,2026-12-08,terkonfirmasi
 F28,variasi,tarif,Apakah sewa 3 bulan dibayar di awal?,"Ya, sewa 3 bulan dibayar sekaligus dengan total Rp4.200.000.",tim proyek,2026-12-08,terkonfirmasi
-F29,asli,biaya,Berapa nominal DP untuk booking kamar?,Nominal DP belum bisa dipastikan di sini. Silakan tanyakan langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
-F29,variasi,biaya,DP-nya berapa?,Nominal DP perlu dikonfirmasi ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
-F29,variasi,biaya,Berapa uang muka untuk pesan kamar?,Besaran DP silakan ditanyakan ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
-F29,variasi,biaya,Minimal DP berapa kalau mau booking?,Nominal DP perlu dikonfirmasi langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
+F29,asli,biaya,Berapa nominal DP untuk booking kamar?,DP minimal Rp500.000. Penyewa boleh membayar DP lebih dari itu sesuai keinginan.,pengelola,2026-12-09,terkonfirmasi
+F29,variasi,biaya,DP-nya berapa?,DP minimal Rp500.000. Penyewa boleh membayar DP lebih dari itu sesuai keinginan.,pengelola,2026-12-09,terkonfirmasi
+F29,variasi,biaya,Berapa uang muka untuk pesan kamar?,DP minimal Rp500.000. Penyewa boleh membayar DP lebih dari itu sesuai keinginan.,pengelola,2026-12-09,terkonfirmasi
+F29,variasi,biaya,Minimal DP berapa kalau mau booking?,DP minimal Rp500.000. Penyewa boleh membayar DP lebih dari itu sesuai keinginan.,pengelola,2026-12-09,terkonfirmasi
 F30,asli,booking,DP dibayar sebelum atau sesudah survei?,Urutan survei dan pembayaran DP sebaiknya dikonfirmasi langsung ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
 F30,variasi,booking,Bayar DP dulu atau survei dulu?,Silakan tanyakan urutannya ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
 F30,variasi,booking,Apakah harus survei dulu sebelum bayar DP?,Detail urutannya perlu dikonfirmasi ke pengelola lewat WhatsApp di +62 821-9926-9238.,tim proyek (menunggu konfirmasi pemilik),2026-12-08,perlu konfirmasi
