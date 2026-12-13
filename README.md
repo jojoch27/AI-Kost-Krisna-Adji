@@ -10,13 +10,13 @@ Calon penyewa sering menanyakan hal yang sama (tarif, fasilitas, aturan, booking
 |---|---|---|
 | `data/kos_faq_dataset.csv` | 121 pertanyaan (31 intent F01–F32, kolom `jenis` = asli/variasi) | Tim Data Science |
 | `data/intent_tambahan.csv` | 31 contoh intent non-FAQ: `sapaan` (6), `terima_kasih` (5), dan `fallback` (20) | Dibuat tim AI |
-| `data/variasi_tambahan.csv` | 251 variasi pertanyaan tambahan (5–11 per intent), hanya untuk melatih klasifikasi intent | Dibuat tim AI |
+| `data/variasi_tambahan.csv` | 253 variasi pertanyaan tambahan (5–11 per intent), hanya untuk melatih klasifikasi intent | Dibuat tim AI |
 | `data/uji_unseen.csv` | 48 pertanyaan baru yang tidak ada di data latih (38 in-scope + 10 di luar topik → `fallback`) | Dibuat tim AI untuk pengujian |
 
 - **Label intent** = `id_fakta` (bukan `kategori`), supaya hasil klasifikasi langsung menunjuk ke satu jawaban.
 - **Variasi tambahan** hanya berisi pertanyaan, bukan fakta baru: jawabannya tetap diambil dari dataset FAQ tim Data Science. Variasi mencakup bahasa santai, singkatan, dan salah ketik (`brp`, `nginep`, `kost`, `wa`).
 - **Pencegahan kebocoran data uji:** setiap variasi dicek kemiripannya (cosine similarity TF-IDF karakter) terhadap `uji_unseen.csv`. Variasi dengan kemiripan ≥ 0.75 ditulis ulang, sehingga kemiripan tertinggi sekarang < 0.75.
-- **Perbandingan dengan dataset FAQ:** tidak ada pertanyaan yang sama persis dengan `kos_faq_dataset.csv` (setelah normalisasi). Sebanyak 24 dari 251 variasi cukup mirip (kemiripan ≥ 0.75) dengan pertanyaan FAQ, dan semuanya berlabel intent yang sama. Label variasi juga dicek agar tidak bertentangan dengan label FAQ.
+- **Perbandingan dengan dataset FAQ:** tidak ada pertanyaan yang sama persis dengan `kos_faq_dataset.csv` (setelah normalisasi). Sebanyak 24 dari 253 variasi cukup mirip (kemiripan ≥ 0.75) dengan pertanyaan FAQ, dan semuanya berlabel intent yang sama. Label variasi juga dicek agar tidak bertentangan dengan label FAQ.
 - **Intent `fallback`** dilatih dari contoh pertanyaan yang jawabannya tidak ada di dataset: hewan peliharaan, topik kos yang belum ada faktanya (merokok, masak di kamar), dan topik di luar kos. Beberapa contoh sengaja memakai kata yang mirip pertanyaan kos (`harga emas hari ini`, `sekarang jam berapa`) agar model tidak hanya mengandalkan kata kunci. Pertanyaan berintent `fallback` diteruskan ke RAG. Kemiripan tertingginya dengan data uji 0.60.
 - **Jawaban** diambil dari baris `jenis = asli` tiap intent. Intent berstatus `perlu konfirmasi` (F22, F30) diberi catatan agar penyewa mengecek ulang ke pengelola.
 
@@ -39,21 +39,21 @@ Karena ukuran data latih berbeda, LOOCV antar-versi data tidak bisa dibandingkan
 | FAQ (152) | C – Logistic Regression, kata + karakter | 0.664 | 0.652 | 0.658 | 0.00 | 0.646 | 0.587 |
 | FAQ (152) | D – Linear SVM, kata + karakter | 0.678 | 0.683 | 0.789 | 0.29 | 0.792 | 0.761 |
 | FAQ (152) | E – Linear SVM, kata + karakter + stemming | 0.664 | 0.675 | 0.816 | 0.30 | 0.792 | 0.769 |
-| FAQ + variasi (403) | A – Naive Bayes, TF-IDF kata | 0.762 | 0.773 | 0.947 | 0.00 | 0.875 | 0.914 |
-| FAQ + variasi (403) | B – Logistic Regression, TF-IDF kata | 0.787 | 0.798 | 0.947 | 0.11 | 0.875 | 0.921 |
-| FAQ + variasi (403) | C – Logistic Regression, kata + karakter | 0.844 | 0.850 | 0.974 | 0.46 | 0.958 | 0.981 |
-| **FAQ + variasi (403)** | **D – Linear SVM, kata + karakter** | **0.851** | **0.853** | 0.974 | 0.66 | **0.979** | **0.984** |
-| FAQ + variasi (403) | E – Linear SVM, kata + karakter + stemming | 0.839 | 0.840 | 1.000 | 0.76 | 0.958 | 0.958 |
+| FAQ + variasi (405) | A – Naive Bayes, TF-IDF kata | 0.756 | 0.767 | 0.947 | 0.00 | 0.875 | 0.914 |
+| FAQ + variasi (405) | B – Logistic Regression, TF-IDF kata | 0.785 | 0.796 | 0.947 | 0.11 | 0.875 | 0.921 |
+| FAQ + variasi (405) | C – Logistic Regression, kata + karakter | 0.844 | 0.849 | 0.974 | 0.54 | 0.938 | 0.947 |
+| **FAQ + variasi (405)** | **D – Linear SVM, kata + karakter** | **0.852** | **0.853** | 0.974 | 0.68 | **0.979** | **0.984** |
+| FAQ + variasi (405) | E – Linear SVM, kata + karakter + stemming | 0.842 | 0.843 | 1.000 | 0.72 | 0.938 | 0.951 |
 
 Jumlah data latih sudah termasuk intent `sapaan`, `terima_kasih`, dan `fallback` (total 34 intent).
 
-**Model terpilih: D (Linear SVM, TF-IDF kata 1–2 gram + karakter 2–5 gram) dengan data FAQ + variasi, threshold 0.66.**
+**Model terpilih: D (Linear SVM, TF-IDF kata 1–2 gram + karakter 2–5 gram) dengan data FAQ + variasi, threshold 0.68.**
 
 Temuan:
 - Menambah variasi pertanyaan adalah perbaikan terbesar: macro-F1 data uji naik dari 0.761 ke 0.984 untuk model yang sama.
 - N-gram karakter konsisten membantu karena tahan terhadap salah ketik dan variasi imbuhan (`ngekos`, `nginep`, `kenceng`).
 - Stemming tidak membantu pada data sekecil ini karena menghilangkan sebagian pembeda antar-intent.
-- Melatih intent `fallback` membuat pertanyaan di luar topik dikenali dengan yakin. Contohnya, "boleh bawa kucing?" sebelumnya terbaca F13 (tamu menginap) dengan confidence 0.729, hanya 0.001 di bawah threshold lama. Sekarang terbaca `fallback` dengan confidence 0.854, sedangkan F13 turun ke 0.048. Kesepuluh pertanyaan di luar topik pada data uji terklasifikasi benar, termasuk hewan yang tidak ada di data latih ("boleh pelihara kelinci gak kak").
+- Melatih intent `fallback` membuat pertanyaan di luar topik dikenali dengan yakin. Contohnya, "boleh bawa kucing?" sebelumnya terbaca F13 (tamu menginap) dengan confidence 0.729, hanya 0.001 di bawah threshold lama. Sekarang terbaca `fallback` dengan confidence 0.853, sedangkan F13 turun ke 0.048. Kesepuluh pertanyaan di luar topik pada data uji terklasifikasi benar, termasuk hewan yang tidak ada di data latih ("boleh pelihara kelinci gak kak").
 - Satu-satunya kesalahan tersisa: "ada promo sewa 3 bulanan?" terbaca F03 (tarif 1 bulan), seharusnya F04.
 
 ## Keterbatasan
