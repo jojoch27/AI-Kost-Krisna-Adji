@@ -6,12 +6,12 @@ Modul klasifikasi intent untuk chatbot Kost Krisna Aji (divisi AI). Pertanyaan c
 Calon penyewa sering menanyakan hal yang sama (tarif, fasilitas, aturan, booking) dengan kalimat berbeda. Pengelola harus membalas manual lewat WhatsApp. Klasifikasi intent memetakan berbagai variasi kalimat ke satu fakta yang sama sehingga jawaban konsisten dan akurat.
 
 ## Data
-| File | Isi |
-|---|---|
-| `data/kos_faq_dataset.csv` | 120 pertanyaan (31 intent F01–F32, kolom `jenis` = asli/variasi) |
-| `data/intent_tambahan.csv` | 31 contoh intent non-FAQ: `sapaan` (6), `terima_kasih` (5), dan `fallback` (20) |
-| `data/variasi_tambahan.csv` | 248 variasi pertanyaan tambahan (5–11 per intent), hanya untuk melatih klasifikasi intent |
-| `data/uji_unseen.csv` | 48 pertanyaan baru yang tidak ada di data latih (38 in-scope + 10 di luar topik → `fallback`) |
+| File | Isi | Sumber |
+|---|---|---|
+| `data/kos_faq_dataset.csv` | 120 pertanyaan (31 intent F01–F32, kolom `jenis` = asli/variasi) | Tim Data Science |
+| `data/intent_tambahan.csv` | 31 contoh intent non-FAQ: `sapaan` (6), `terima_kasih` (5), dan `fallback` (20) | Dibuat tim AI |
+| `data/variasi_tambahan.csv` | 248 variasi pertanyaan tambahan (5–11 per intent), hanya untuk melatih klasifikasi intent | Dibuat tim AI |
+| `data/uji_unseen.csv` | 48 pertanyaan baru yang tidak ada di data latih (38 in-scope + 10 di luar topik → `fallback`) | Dibuat tim AI untuk pengujian |
 
 - **Label intent** = `id_fakta` (bukan `kategori`), supaya hasil klasifikasi langsung menunjuk ke satu jawaban.
 - **Variasi tambahan** hanya berisi pertanyaan, bukan fakta baru: jawabannya tetap diambil dari dataset FAQ tim Data Science. Variasi mencakup bahasa santai, singkatan, dan salah ketik (`brp`, `nginep`, `kost`, `wa`).
@@ -88,22 +88,40 @@ Yang dibutuhkan hanya `pipeline_intent.ipynb` dan folder `data/` di folder yang 
 Jika dataset FAQ diperbarui tim Data Science, cukup ganti `data/kos_faq_dataset.csv` lalu jalankan ulang notebook.
 
 ### Endpoint
+Format request dan response `/api/v1/chat` mengikuti kontrak di PRD Full-stack (bagian 8.1), sehingga backend Express bisa memanggilnya tanpa perubahan kode.
+
 | Method | Path | Body | Keterangan |
 |---|---|---|---|
-| GET | `/health` | – | Status API, threshold, jumlah intent |
-| POST | `/predict` | `{"pesan": "..."}` | Top-3 intent beserta confidence |
-| POST | `/chat` | `{"pesan": "...", "available_rooms": 2}` | Jawaban akhir chatbot (`available_rooms` opsional) |
+| GET | `/health` | – | Status API, RAG aktif atau tidak, threshold, jumlah intent |
+| POST | `/api/v1/chat` | `{"session_id": "...", "message": "...", "available_rooms": 2}` | Jawaban chatbot. Endpoint default yang dipanggil backend Express. `session_id` dan `available_rooms` opsional |
+| POST | `/chat` | sama dengan di atas | Alias dari `/api/v1/chat` |
+| POST | `/predict` | `{"message": "..."}` | Top-3 intent beserta confidence, tanpa jawaban |
 
-Contoh respons `/chat`:
+Contoh respons `/api/v1/chat`:
 ```json
 {
+  "status": "success",
+  "session_id": "sess_98a7bc",
   "intent": "F03",
-  "kategori": "tarif",
+  "confidence": 0.9991,
+  "reply": "Rp1.500.000 per bulan untuk sewa 1 bulan.",
+  "is_out_of_context": false,
   "sumber_jawaban": "intent",
-  "jawaban": "Rp1.500.000 per bulan untuk sewa 1 bulan.",
   "perlu_konfirmasi": false,
-  "kandidat": [{"intent": "F03", "confidence": 0.9863}, ...]
+  "kandidat": [{"intent": "F03", "confidence": 0.9991}, ...]
 }
+```
+- `status`, `intent`, `confidence`, `reply`, `is_out_of_context` adalah field kontrak PRD. Backend Express memakai `reply` sebagai teks balasan.
+- `is_out_of_context` bernilai `true` jika tidak ada data yang bisa menjawab (pesan fallback ke WhatsApp pengelola, atau RAG tidak menemukan konteks).
+- `sumber_jawaban`, `perlu_konfirmasi`, `kandidat` adalah field tambahan untuk log dan debugging.
+
+### Integrasi dengan Website
+Sesuai PRD, alurnya: frontend → backend Express (`POST /api/v1/chat`) → API ini. Frontend tidak memanggil API ini secara langsung, sehingga API ini tidak membuka CORS.
+
+Di `backend/.env` website, cukup atur:
+```
+AI_SERVICE_URL=http://localhost:8000
+AI_MOCK_MODE=false
 ```
 
 ### Integrasi RAG
@@ -126,4 +144,4 @@ preprocessing.py, chatbot.py, app.py
 model/                  intent_model.joblib, intent_config.json, jawaban_intent.json, perbandingan_model.csv
 ```
 
-File yang dihasilkan notebook tidak perlu di-commit karena selalu bisa dibuat ulang dengan menjalankan notebook. `.gitignore` di repo sudah mengecualikan file-file itu, beserta `.env`, `.rag_cache/`, `__pycache__/`, dan `.ipynb_checkpoints/`. Jika FS perlu menjalankan API tanpa membuka notebook, hapus baris `model/`, `preprocessing.py`, `chatbot.py`, dan `app.py` dari `.gitignore`.
+File yang dihasilkan notebook tidak perlu di-commit karena selalu bisa dibuat ulang dengan menjalankan notebook. `.gitignore` di repo sudah mengecualikan file-file itu, beserta `.env`, `.rag_cache/`, `__pycache__/`, dan `.ipynb_checkpoints/`. Jika tim Full-stack perlu menjalankan API tanpa membuka notebook, hapus baris `model/`, `preprocessing.py`, `chatbot.py`, dan `app.py` dari `.gitignore`.
