@@ -81,7 +81,7 @@ class KosRAGEngine:
         csv_path: str = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "kos_faq_dataset.csv"),
         embed_model: str = "gemini-embedding-001",
         gen_model: str = "gemini-3.5-flash-lite",
-        top_k: int = 3,
+        top_k: int = 5,
         # Terukur pada dataset v4 (31 fakta): top-1 pertanyaan relevan >= 0.77,
         # pertanyaan di luar topik <= 0.66.
         threshold: float = 0.70,
