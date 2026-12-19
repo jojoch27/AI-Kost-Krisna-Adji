@@ -133,6 +133,37 @@ RAG bersifat opsional. Jika `rag_engine.py` (dibuat rekan divisi AI) diletakkan 
 
 Field `sumber_jawaban` di respons `/chat` bernilai `intent`, `rag`, atau `default`, sehingga bisa dipakai untuk log/monitoring.
 
+## Sumber Data, Library, dan API
+
+### Data
+| Item | Sumber |
+|---|---|
+| `data/kos_faq_dataset.csv` | Tim Data Science A26-CS245: https://github.com/Hisyam-L/Capstone_Projek_Data_Science |
+| `data/intent_tambahan.csv`, `data/variasi_tambahan.csv`, `data/uji_unseen.csv` | Dibuat sendiri oleh tim AI A26-CS245 |
+| Jumlah kamar kosong (`available_rooms`) | Dikirim backend website: https://github.com/Abidzan12/Website-Kost-Krisna-aji |
+
+### API model
+| Item | Kegunaan | Sumber |
+|---|---|---|
+| Gemini API, `gemini-embedding-001` | Embedding fakta dan pertanyaan untuk RAG | https://ai.google.dev/gemini-api/docs |
+| Gemini API, `gemini-3.5-flash-lite` | Menyusun jawaban RAG | https://ai.google.dev/gemini-api/docs |
+
+### Library
+| Library | Kegunaan | Sumber |
+|---|---|---|
+| scikit-learn | TF-IDF, model klasifikasi, dan evaluasi | https://scikit-learn.org |
+| Sastrawi | Stemming bahasa Indonesia (konfigurasi E) | https://pypi.org/project/Sastrawi/ |
+| pandas | Membaca dan mengolah data | https://pandas.pydata.org |
+| NumPy | Operasi numerik | https://numpy.org |
+| SciPy | Softmax untuk menghitung confidence | https://scipy.org |
+| Matplotlib | Grafik di notebook | https://matplotlib.org |
+| joblib | Menyimpan dan memuat model | https://joblib.readthedocs.io |
+| FAISS (`faiss-cpu`) | Mencari fakta yang relevan untuk RAG | https://github.com/facebookresearch/faiss |
+| Google Gen AI SDK (`google-genai`) | Memanggil Gemini API | https://github.com/googleapis/python-genai |
+| FastAPI | REST API chatbot | https://fastapi.tiangolo.com |
+| Pydantic | Validasi request dan response API | https://docs.pydantic.dev |
+| Uvicorn | Server untuk menjalankan FastAPI | https://www.uvicorn.org |
+
 ## Struktur
 ```
 pipeline_intent.ipynb   pipeline lengkap (wajib)
